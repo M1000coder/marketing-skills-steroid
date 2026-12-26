@@ -1,0 +1,11 @@
+{
+  "name": "marketing-skills-steroid",
+  "version": "1.0.0",
+  "description": "Get found and chosen: ten skills for SEO, offers, landing pages, email and social content that earns clicks.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
